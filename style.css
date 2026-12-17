@@ -65,7 +65,7 @@ h1 { font-size: clamp(2.7rem, 7.6vw, 6.6rem); font-weight: 700; line-height: 1.2
 .hero.home { flex-direction: column; align-items: center; justify-content: center; padding: 88px var(--pad) 3rem; }
 .home .hero-mark { position: static; transform: none; align-self: center; margin: 0; width: min(80vw, 56svh, 600px); }
 /* ロゴ画像の文字部分（840×110px）を切り出して表示 */
-.hero-word { width: min(78vw, 460px); aspect-ratio: 840 / 110; margin-top: 1.6rem; background: url(orion-logo.png) 51.9% 76.7% / 149.3% auto no-repeat; mix-blend-mode: lighten; }
+.hero-word { overflow: hidden; text-indent: 110%; white-space: nowrap; width: min(78vw, 460px); aspect-ratio: 840 / 110; margin-top: 1.6rem; background: url(orion-logo.png) 51.9% 76.7% / 149.3% auto no-repeat; mix-blend-mode: lighten; }
 .home .actions { justify-content: center; margin-top: 2.6rem; }
 @media (prefers-reduced-motion: no-preference) {
   .hero-mark .d { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.5s cubic-bezier(.6,0,.2,1) forwards; animation-delay: var(--t, 0s); }

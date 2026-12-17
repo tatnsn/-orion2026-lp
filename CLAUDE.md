@@ -18,6 +18,7 @@ orion2026.jp の公式サイト（静的HTML）。
 - `main.js` / `style.css` — 動作と見た目
 - `privacy.html` — プライバシーポリシー
 - `orion-logo.png` — ロゴ画像
+- `og-image.jpg` / `favicon.png` / `apple-touch-icon.png` — SNS共有画像・アイコン
 - `robots.txt` / `sitemap.xml` — SEO設定
 - `netlify.toml` — Netlifyヘッダー設定
 
