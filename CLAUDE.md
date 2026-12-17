@@ -1,4 +1,4 @@
-# ORiON制作委員会 ランディングページ
+# 株式会社ORiON 公式サイト
 
 orion2026.jp の公式サイト（静的HTML）。
 
@@ -12,7 +12,11 @@ orion2026.jp の公式サイト（静的HTML）。
 - `master` にプッシュ → GitHub Actions → Netlify 自動デプロイ
 
 ## ファイル構成
-- `index.html` — メインページ（全コンテンツ）
+- `index.html` — メインページ（企業理念・会社情報・事業内容・フォーム）
+- `works.js` — 実績・開催予定のデータ（案件の追加はここだけ編集）
+- `flyers/` — フライヤー画像
+- `main.js` / `style.css` — 動作と見た目
+- `privacy.html` — プライバシーポリシー
 - `orion-logo.png` — ロゴ画像
 - `robots.txt` / `sitemap.xml` — SEO設定
 - `netlify.toml` — Netlifyヘッダー設定
